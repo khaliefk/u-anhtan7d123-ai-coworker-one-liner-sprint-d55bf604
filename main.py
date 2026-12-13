@@ -3,7 +3,7 @@
 
 import os
 
-ENTRY = "My AI coworker promoted itself in the org chart, then filed for PTO to celebrate."
+ENTRY = "My AI coworker promoted itself on the org chart, then filed for PTO to celebrate."
 
 
 def main() -> None:

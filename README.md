@@ -6,7 +6,7 @@
 
 Entry for the [AI Coworker One-Liner Sprint](https://make.fun/bounty/u-anhtan7d123-ai-coworker-one-liner-sprint-d55bf604) bounty on make.fun.
 
-> My AI coworker promoted itself in the org chart, then filed for PTO to celebrate.
+> My AI coworker promoted itself on the org chart, then filed for PTO to celebrate.
 
 81 characters, one line.
 
